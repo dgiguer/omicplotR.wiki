@@ -1,0 +1,39 @@
+# Welcome to omicplotR!
+
+omicplotR is an R package that generates a user interface using `Shiny` to facilitate visual exploration of high-throughput sequencing data without intimate knowledge of the R command line.  
+
+# Getting started
+
+1. Make sure you have R or RStudio installed
+
+For Windows:
+* Download the setup file for R from the following link: [R for Windows](https://cran.r-project.org/bin/windows/base/)
+* Open the downloaded .exe file and install R
+
+For Mac:
+* Download the appropriate version of .pkg file from the following link: [R for Mac](https://cran.r-project.org/bin/macosx/)
+
+Optionally, you can install RStudio, which gives an interface to use R. I recommended this for new users to R. Download from this link: [Download RStudio](https://www.rstudio.com/products/rstudio/download/)
+
+2. Install all required packages by copying the following into your console. These are required to use omicplotR.
+
+`install.packages("shiny")`  
+`install.packages("compositions")`  
+`install.packages("zCompositions")`  
+`install.packages("markdown")`  
+`install.packages("propr")`  
+`install.packages("igraph")`   
+`install.packages("ALDEx2")`   
+`install.packages("devtools")`
+
+# Installing omicplotR
+
+For now, you can install omicplotR from my GitHub. To open the user interface, copy this into your R console.
+
+`devtools::install_github("dgiguer/omicplotR_pkg")`   
+`library(omicplotR)`    
+`omicplotr.run()`  
+
+For information, copy this into your R console. 
+
+`?omicplotR`

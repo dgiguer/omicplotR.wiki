@@ -23,8 +23,8 @@ Optionally, you can install RStudio, which gives an interface to use R. I recomm
 `install.packages("markdown")`  
 `install.packages("propr")`  
 `install.packages("igraph")`   
-`install.packages("ALDEx2")`   
-`install.packages("devtools")`
+`install.packages("devtools")`  
+`devtools::install_github("ggloor/ALDEx2")`    
 
 # Installing omicplotR
 

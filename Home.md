@@ -21,7 +21,7 @@ Optionally, you can install RStudio, which gives an interface to use R. I recomm
 `install.packages("compositions")`  
 `install.packages("zCompositions")`  
 `install.packages("markdown")`  
-`install.packages("propr")`  
+`install.packages("propr")` (Requires R > 3.2.2)  
 `install.packages("igraph")`   
 `install.packages("devtools")`  
 `devtools::install_github("ggloor/ALDEx2")`    

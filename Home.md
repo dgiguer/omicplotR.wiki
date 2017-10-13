@@ -33,7 +33,7 @@ Try http:// if https:// URLs are not supported
 
 # Installing omicplotR
 
-For now, you can install omicplotR from my GitHub. To open the user interface, copy this into your R console.
+For now, you can install omicplotR from my GitHub. Copy this into your R console.
 
 `devtools::install_github("dgiguer/omicplotR_pkg")`   
 `library(omicplotR)`    

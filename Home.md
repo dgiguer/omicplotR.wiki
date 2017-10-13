@@ -15,16 +15,21 @@ For Mac:
 
 Optionally, you can install RStudio, which gives an interface to use R. I recommended this for new users to R. Download from this link: [Download RStudio](https://www.rstudio.com/products/rstudio/download/)
 
-2. Install all required packages by copying the following into your console. These are required to use omicplotR.
+2. Install all required packages by copying the following into your console. If you already have these installed, please reinstall to make sure the packages and R are the most up to date. 
+
+Install Bioconductor and ALDEx2  
+Try http:// if https:// URLs are not supported  
+`source("https://bioconductor.org/biocLite.R")`  
+`biocLite()`  
+`biocLite("ALDEx2")`  
 
 `install.packages("shiny")`  
 `install.packages("compositions")`  
 `install.packages("zCompositions")`  
 `install.packages("markdown")`  
-`install.packages("propr")` (Requires R > 3.2.2)  
+`install.packages("propr")`   
 `install.packages("igraph")`   
 `install.packages("devtools")`  
-`devtools::install_github("ggloor/ALDEx2")`    
 
 # Installing omicplotR
 

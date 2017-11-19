@@ -4,7 +4,7 @@ omicplotR is an R package that generates a user interface using `Shiny` to facil
 
 # Getting started
 
-1. Make sure you have R or RStudio installed
+1. Make sure you have the most recent version of R or RStudio installed. Currently, this is 3.4.2. 
 
 For Windows:
 * Download the setup file for R from the following link: [R for Windows](https://cran.r-project.org/bin/windows/base/)

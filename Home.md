@@ -35,7 +35,7 @@ Try http:// if https:// URLs are not supported
 
 For now, you can install omicplotR from my GitHub. Copy this into your R console.
 
-`devtools::install_github("dgiguer/omicplotR_pkg")`   
+`devtools::install_github("dgiguer/omicplotR_pkg", ref = "3.4")`   
 `library(omicplotR)`    
 `omicplotr.run()`  
 

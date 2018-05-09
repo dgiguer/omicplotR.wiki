@@ -20,8 +20,8 @@ Optionally, you can install RStudio, which gives an interface to use R. I recomm
 Paste the following into your console.
 
 Try http:// if https:// URLs are not supported  
-source("https://bioconductor.org/biocLite.R")  
-biocLite("omicplotR")  
+`source("https://bioconductor.org/biocLite.R")`  
+`biocLite("omicplotR")`  
 
 # Installing the development version 
 

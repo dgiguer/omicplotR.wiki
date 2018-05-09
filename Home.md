@@ -4,7 +4,7 @@ omicplotR is an R package that generates a user interface using `Shiny` to facil
 
 # Getting started
 
-1. Make sure you have the most recent version of R or RStudio installed. Currently, this is 3.4.2. 
+1. Make sure you have the most recent version of R or RStudio installed. Currently, this is 3.5. 
 
 For Windows:
 * Download the setup file for R from the following link: [R for Windows](https://cran.r-project.org/bin/windows/base/)
@@ -15,11 +15,21 @@ For Mac:
 
 Optionally, you can install RStudio, which gives an interface to use R. I recommended this for new users to R. Download from this link: [Download RStudio](https://www.rstudio.com/products/rstudio/download/)
 
-2. Install all required packages by copying the following into your console. If you already have these installed, please reinstall to make sure the packages and R are the most up to date. 
+# Installing Bioconductor release of omicplotR
 
-Install Bioconductor and ALDEx2  
+Paste the following into your console.
+
 Try http:// if https:// URLs are not supported  
-`source("https://bioconductor.org/biocLite.R")`  
+source("https://bioconductor.org/biocLite.R")  
+biocLite("omicplotR")  
+
+# Installing the development version 
+
+This version will be the most up to date with the newest features. 
+
+Install Bioconductor and ALDEx2
+Try http:// if https:// URLs are not supported  
+`source("https://bioconductor.org/biocLite.R")`   
 `biocLite()`  
 `biocLite("ALDEx2")`  
 
@@ -27,17 +37,11 @@ Try http:// if https:// URLs are not supported
 `install.packages("compositions")`  
 `install.packages("zCompositions")`  
 `install.packages("markdown")`  
-`install.packages("propr")`   
-`install.packages("igraph")`   
+`install.packages("propr")`  
+`install.packages("igraph")`  
 `install.packages("devtools")`  
 
-# Installing omicplotR
-
-For now, you can install omicplotR from my GitHub. Copy this into your R console.
-
-`devtools::install_github("dgiguer/omicplotR", ref = "3.4")`   
-`library(omicplotR)`    
-`omicplotr.run()`  
+`devtools::install_github("dgiguer/omicplotR", ref = "dev")`
 
 For information, copy this into your R console. 
 

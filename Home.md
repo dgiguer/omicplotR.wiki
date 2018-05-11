@@ -23,6 +23,11 @@ Try http:// if https:// URLs are not supported
 `source("https://bioconductor.org/biocLite.R")`  
 `biocLite("omicplotR")`  
 
+Launch omicplotR in your default browser. 
+
+`library(omicplotR)`  
+`omicplotr.run()`  
+
 # Installing the development version 
 
 This version will be the most up to date with the newest features. 
@@ -42,6 +47,9 @@ Try http:// if https:// URLs are not supported
 `install.packages("devtools")`  
 
 `devtools::install_github("dgiguer/omicplotR", ref = "dev")`
+
+`library(omicplotR)`  
+`omicplotr.run()`  
 
 For information, copy this into your R console. 
 

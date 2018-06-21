@@ -17,11 +17,13 @@ Optionally, you can install RStudio, which gives an interface to use R. I recomm
 
 # Installing Bioconductor release of omicplotR
 
-Paste the following into your console.
+Install the `BiocManager` package from CRAN.
 
-Try http:// if https:// URLs are not supported  
-`source("https://bioconductor.org/biocLite.R")`  
-`biocLite("omicplotR")`  
+`install.packages("BiocManager")`
+
+Install `omicplotR` from Bioconductor.
+
+`BiocManager::install("omicplotR")`
 
 Launch omicplotR in your default browser. 
 
@@ -33,10 +35,8 @@ Launch omicplotR in your default browser.
 This version will be the most up to date with the newest features. 
 
 Install Bioconductor and ALDEx2
-Try http:// if https:// URLs are not supported  
-`source("https://bioconductor.org/biocLite.R")`   
-`biocLite()`  
-`biocLite("ALDEx2")`  
+Try http:// if https:// URLs are not supported   
+`BiocManager::install("ALDEx2")`  
 
 `install.packages("shiny")`  
 `install.packages("compositions")`  

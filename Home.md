@@ -32,25 +32,28 @@ Launch omicplotR in your default browser.
 
 # Installing the development version 
 
-This version will be the most up to date with the newest features. 
+This version will be the most up to date with the newest features. If you want to install the dev version via Bioconductor: 
 
-Install Bioconductor and ALDEx2
-Try http:// if https:// URLs are not supported   
-`BiocManager::install("ALDEx2")`  
+```
+install.packages("BiocManager")
+BiocManager::install("omicplotR", version = "devel")
+```
 
-`install.packages("shiny")`  
-`install.packages("compositions")`  
-`install.packages("zCompositions")`  
-`install.packages("markdown")`  
-`install.packages("propr")`  
-`install.packages("igraph")`  
-`install.packages("devtools")`  
+Alternatively, you can install directly from this Github page (*probably* easier). 
 
-`devtools::install_github("dgiguer/omicplotR", ref = "dev")`
+```
+install.packages("shiny")  
+BiocManager::install("ALDEx2")  
+install.packages("shiny")  
+install.packages("compositions")  
+install.packages("zCompositions")  
+install.packages("markdown")  
+install.packages("propr")   
+install.packages("igraph")  
+install.packages("devtools")  
+```
+Last step. The master branch is the same as Bioconductor development branch. 
+`devtools::install_github("dgiguer/omicplotR", ref = "master")`
 
 `library(omicplotR)`  
 `omicplotr.run()`  
-
-For information, copy this into your R console. 
-
-`?omicplotR`

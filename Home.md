@@ -32,7 +32,7 @@ Launch omicplotR in your default browser.
 
 # Installing the development version 
 
-This version will be the most up to date with the newest features. If you want to install the dev version via Bioconductor: 
+This version will be the most up to date with the newest features. If you want to install the dev version via Bioconductor, you will need to install the R development version (if installing mid-April to mid-October). Instructions can be found [here.](https://cran.r-project.org).
 
 ```
 install.packages("BiocManager")

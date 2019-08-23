@@ -30,6 +30,8 @@ Launch omicplotR in your default browser.
 `library(omicplotR)`  
 `omicplotr.run()`  
 
+`omicplotR` opens using the current settings of your browser. The plots and text are scaled relative to your browser size.  If the font or plots appear too large or small, they can be scaled by zooming in or out using your browser. On macOS, the command is `command +` and `command -` for zooming in and out, respectively, while on Windows the command are `ctrl +` and `ctrl -`. 
+
 # Installing the development version 
 
 This version will be the most up to date with the newest features. If you want to install the dev version via Bioconductor, you will need to install the R development version (if installing mid-April to mid-October). Instructions can be found [here.](https://cran.r-project.org)

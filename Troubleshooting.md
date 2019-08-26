@@ -1,6 +1,6 @@
 # Troubleshooting
 
-If there are unexpected error messages or bugs, please report them by submitting an issue [here.] (https://github.com/dgiguer/omicplotR/issues) I will do my best to get in touch quickly to resolve the issue!
+If there are unexpected error messages or bugs, please report them by submitting an issue [here.](https://github.com/dgiguer/omicplotR/issues) I will do my best to get in touch quickly to resolve the issue!
 
 ### Combine taxonomy column to required format
 

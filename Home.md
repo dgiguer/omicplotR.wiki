@@ -30,7 +30,9 @@ Launch omicplotR in your default browser.
 `library(omicplotR)`  
 `omicplotr.run()`  
 
-`omicplotR` opens using the current settings of your browser. The plots and text are scaled relative to your browser size.  If the font or plots appear too large or small, they can be scaled by zooming in or out using your browser. On macOS, the command is `command +` and `command -` for zooming in and out, respectively, while on Windows the command are `ctrl +` and `ctrl -`. 
+
+### Resizing the window
+`omicplotR` scale relative to the current sizing parameters of your browser. If the font or plots appear too large or small, they can be scaled by zooming in or out using your browser. On macOS, the command is `command +` and `command -` for zooming in and out, respectively, while on Windows the command are `ctrl +` and `ctrl -`. 
 
 # Installing the development version 
 

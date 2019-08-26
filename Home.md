@@ -4,7 +4,7 @@ omicplotR is an R package that generates a user interface using `Shiny` to facil
 
 # Getting started
 
-1. Make sure you have the most recent version of R or RStudio installed. Currently, this is 3.5. 
+1. Make sure you have the most recent version of R or RStudio installed. When installing the release branch through Bioconductor, you must have the R version 3.5 or higher. 
 
 For Windows:
 * Download the setup file for R from the following link: [R for Windows](https://cran.r-project.org/bin/windows/base/)

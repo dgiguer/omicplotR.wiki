@@ -119,7 +119,7 @@ With this PCA biplot, although there is a low % variance explained on the 1st co
 
 We can further investigate the differences between the healthy and disease state by performing differential expression analysis using `ALDEx2`. To compare the healthy group against the bacterial vaginosis group, select the conditions from the metadata by clicking the "From metadata" radiobutton. For the column, select `study`, for group 1 select the bacterial vaginosis group (`b_bv`), and for group 2 select the healthy `b_cont`. Click the "Generate effect plot" button. By hovering your cursor over point on the graph, you can identify features that are differentially expressed. In this case, the 1, 3, 17, 43 have a significantly different effect size above 1. **Note: statistical significance does not always imply biological significance.** Although are the red points are statistically significant, it is up to the user to determine if they are biologically significant (i.e., is there a big enough difference?).
 
-![bv effect](bv_effect.png)
+![bv effect](www/bv_effect.png)
 
 ## Biological Significance
 

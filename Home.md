@@ -4,7 +4,7 @@ omicplotR is an R package that generates a user interface using `Shiny` to facil
 
 # Getting started
 
-1. Make sure you have the most recent version of R or RStudio installed. Currently, this is 3.5. 
+1. Make sure you have the most recent version of R or RStudio installed. When installing the release branch through Bioconductor, you must have the R version 3.5 or higher. 
 
 For Windows:
 * Download the setup file for R from the following link: [R for Windows](https://cran.r-project.org/bin/windows/base/)
@@ -29,6 +29,10 @@ Launch omicplotR in your default browser.
 
 `library(omicplotR)`  
 `omicplotr.run()`  
+
+
+### Resizing the window
+`omicplotR` scale relative to the current sizing parameters of your browser. If the font or plots appear too large or small, they can be scaled by zooming in or out using your browser. On macOS, the command is `command +` and `command -` for zooming in and out, respectively, while on Windows the command are `ctrl +` and `ctrl -`. 
 
 # Installing the development version 
 

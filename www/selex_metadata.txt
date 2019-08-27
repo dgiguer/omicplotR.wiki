@@ -1,0 +1,15 @@
+SampleId	Condition
+X1_ANS	Nonselective
+X1_BNS	Nonselective
+X1_CNS	Nonselective
+X1_DNS	Nonselective
+X2_ANS	Nonselective
+X2_CNS	Nonselective
+X2_DNS	Nonselective
+X1_AS	Selective
+X1_BS	Selective
+X1_CS	Selective
+X1_DS	Selective
+X2_AS	Selective
+X2_CS	Selective
+X2_DS	Selective

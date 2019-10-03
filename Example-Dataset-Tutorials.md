@@ -1,5 +1,7 @@
 # Example dataset tutorials
 
+The input files for the dataset used in omicplotr for generation of the supplemental figures 1 and 2 in the manuscript can be here: [dataset](www/PRJEB21446_data.txt) and [final_metadata.txt](www/final_metadata.txt).
+
 Using the example datasets provided with `omicplotR`, these tutorials will run through usage examples as well as briefly describing the biological significance in each case. For more information, see the papers cited.
 
 ## Selex
